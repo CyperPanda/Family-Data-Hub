@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>فتح الرابط المحلي</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #f4f6f8;
+      color: #111827;
+      display: grid;
+      place-items: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 28px 24px;
+      max-width: 420px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    }
+    h1 {
+      font-size: 20px;
+      margin: 0 0 10px;
+    }
+    p {
+      font-size: 14px;
+      color: #4b5563;
+      margin: 0 0 20px;
+      line-height: 1.6;
+    }
+    a.btn {
+      display: inline-block;
+      background: #16a34a;
+      color: #fff;
+      text-decoration: none;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-weight: 600;
+    }
+    .url {
+      margin-top: 16px;
+      font-size: 13px;
+      direction: ltr;
+      color: #374151;
+      word-break: break-all;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>الانتقال إلى السيرفر المحلي</h1>
+    <p>تأكد إنك متصل بنفس شبكة الـ Wi-Fi في البيت، ثم اضغط على الزر لفتح الرابط.</p>
+    <a class="btn" href="http://192.168.1.6:8000/" rel="noopener noreferrer">فتح الموقع الآن</a>
+    <div class="url">http://192.168.1.6:8000/</div>
+  </main>
+
+  <script>
+    // تحويل تلقائي بعد ثانية (لو المتصفح سمح بيه)
+    setTimeout(() => {
+      window.location.replace("http://192.168.1.6:8000/");
+    }, 1000);
+  </script>
+</body>
+</html>
